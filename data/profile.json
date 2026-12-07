@@ -1,0 +1,434 @@
+{
+  "name": "Ruba Al-Hamdan",
+  "nameAr": "ربى الحمدان",
+  "role": "IT Student at Qassim University · AI Engineering & Software Development",
+  "location": "Saudi Arabia",
+  "email": "ruba1lhamdan@gmail.com",
+  "status": "Open to Opportunities",
+  "intro": "I build intelligent systems, explore emerging technologies, and turn ideas into real-world digital solutions.",
+  "about": "I'm a senior Information Technology student at Qassim University, passionate about AI engineering, software development, and building intelligent digital experiences.\n\nMy work spans agentic AI, large language models, RAG, machine learning, computer vision, and web applications. I enjoy exploring how different technologies can work together to solve real-world problems.\n\nBeyond coding, I'm interested in the entire journey of building a product — from research and business feasibility to system design, development, and deployment.\n\nI'm naturally curious, always experimenting, and happiest when I'm turning an idea into something real.",
+  "skills": [
+    "AI Engineering",
+    "Agentic AI",
+    "Machine Learning",
+    "Large Language Models (LLMs)",
+    "RAG",
+    "Computer Vision",
+    "Software Development",
+    "Web Development",
+    "Data Analytics",
+    "Data Visualization",
+    "System Design",
+    "Database Design",
+    "API Development",
+    "Cloud Computing",
+    "Workflow Automation",
+    "Business Analysis",
+    "Feasibility Studies",
+    "Project Management"
+  ],
+  "tools": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "SQL",
+    "React.js",
+    "FastAPI",
+    "CSS",
+    "LangChain",
+    "LangGraph",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Streamlit",
+    "PostgreSQL",
+    "Supabase",
+    "Firebase",
+    "MySQL",
+    "n8n",
+    "Git",
+    "GitHub",
+    "Android Studio",
+    "Figma",
+    "ClickUp",
+    "Tailwind CSS",
+    "Vite",
+    "Plotly",
+    "Gradio"
+  ],
+  "links": [
+    {
+      "l": "LinkedIn",
+      "u": "https://www.linkedin.com/in/ruba-alhamdan-15576039a"
+    },
+    {
+      "l": "GitHub",
+      "u": "https://github.com/ITRuba"
+    },
+    {
+      "l": "CV",
+      "u": ""
+    }
+  ],
+  "projects": [
+    {
+      "t": "RAWD — Behavior-Based Motor Insurance",
+      "cat": "InsurTech · AI · Mobile App",
+      "year": "2026–2027",
+      "role": "System Analyst & Co-Designer",
+      "desc": "Co-designed a smartphone-based motor insurance system that uses driving behavior to assess risk. Contributed to requirements analysis, system modeling, risk assessment workflows, and insurer API design, helping translate the concept into a structured system architecture.",
+      "tech": [
+        "UML",
+        "ERD",
+        "REST API Design",
+        "Machine Learning",
+        "Mobile Telematics",
+        "GPS",
+        "Figma",
+        "System Analysis"
+      ],
+      "status": "In progress",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": true,
+      "award": "",
+      "problem": "Traditional motor insurance pricing does not always reflect individual driving behavior and risk.",
+      "build": "Contributed to research, requirements engineering, UML modeling, database design, mobile telematics, risk assessment workflows, insurer API design, and branding.",
+      "outcome": "Established a structured system design for smartphone-based driving risk assessment. Implementation is in progress.",
+      "skills": [
+        "System Design",
+        "Database Design",
+        "API Development"
+      ]
+    },
+    {
+      "t": "Ghosn Al-Qana",
+      "cat": "Agentic AI · Computer Vision · LLMs",
+      "year": "2026",
+      "role": "Agentic AI Developer",
+      "desc": "Developed an agricultural decision-support system combining computer vision, LLMs, and agentic workflows using LangGraph, Gemini Vision, Claude, and a knowledge base. Integrated tool calling, memory, validation, and human-in-the-loop mechanisms. Awarded first place in the Agentic AI Bootcamp Hackathon.",
+      "tech": [
+        "Python",
+        "LangGraph",
+        "Gemini Vision",
+        "Claude",
+        "LLMs",
+        "Computer Vision",
+        "Knowledge Base",
+        "Gradio"
+      ],
+      "status": "",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": true,
+      "award": "1st Place · Agentic AI Bootcamp Hackathon",
+      "problem": "Agricultural decision-making requires reliable interpretation of visual observations and relevant agricultural knowledge.",
+      "build": "Developed an agentic AI system integrating computer vision, LLMs, knowledge retrieval, tool calling, memory, validation, and human-in-the-loop workflows.",
+      "outcome": "Won first place in the Agentic AI Bootcamp Hackathon.",
+      "skills": [
+        "Large Language Models (LLMs)"
+      ]
+    },
+    {
+      "t": "Wafeer",
+      "cat": "Applied AI · RAG · Web Application",
+      "year": "2026",
+      "role": "AI & Web Developer",
+      "desc": "Developed and deployed an AI-powered home utilities auditing platform integrating OCR, RAG, AI-generated reports, decision simulation, and weather data to support informed household utility decisions.",
+      "tech": [
+        "OCR",
+        "RAG",
+        "LLMs",
+        "Web Development",
+        "Weather Data Integration"
+      ],
+      "status": "Deployed",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": true,
+      "award": "",
+      "problem": "Households need clearer insights into utility consumption and opportunities to reduce expenses.",
+      "build": "Developed an AI-powered platform integrating OCR, RAG, weather data, automated reports, and decision simulation.",
+      "outcome": "Delivered a deployed web application that supports informed household utility decisions.",
+      "skills": [
+        "Large Language Models (LLMs)"
+      ]
+    },
+    {
+      "t": "SALS",
+      "cat": "E-Commerce · B2B SaaS",
+      "year": "2026",
+      "role": "Web Developer & Business Analyst",
+      "desc": "Developed a B2B logistics web application prototype and conducted a business feasibility study covering market analysis, pricing strategies, subscription models, and financial projections. Designed merchant workflows, shipping management, and tracking features.",
+      "tech": [
+        "React.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "Vite",
+        "Web Development",
+        "Business Analysis"
+      ],
+      "status": "Prototype",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": true,
+      "award": "",
+      "problem": "Online merchants need a centralized solution to simplify shipment management, pricing, and logistics operations.",
+      "build": "Developed a web application prototype and conducted a feasibility study covering market analysis, financial projections, subscription models, and business requirements.",
+      "outcome": "Delivered a functional MVP demonstrating merchant workflows, shipment creation, pricing, tracking, and subscription management.",
+      "skills": [
+        "CSS",
+        "Feasibility Studies"
+      ]
+    },
+    {
+      "t": "IoT Sensor Analytics Dashboard",
+      "cat": "Machine Learning · IoT · Data Science",
+      "year": "2026",
+      "role": "Machine Learning & Dashboard Developer",
+      "desc": "Trained and evaluated a machine learning model for environmental sensor forecasting and developed an interactive dashboard using Python and Streamlit to visualize sensor trends, predicted values, and model performance metrics.",
+      "tech": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Streamlit",
+        "Plotly",
+        "Machine Learning",
+        "Data Visualization"
+      ],
+      "status": "",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": false,
+      "award": "",
+      "problem": "Raw environmental sensor data can be difficult to interpret without meaningful visualization and predictive analysis.",
+      "build": "Trained and evaluated a machine learning model and developed an interactive Streamlit dashboard for sensor trends, forecasts, and performance metrics.",
+      "outcome": "Created an interactive analytical interface that makes historical data, predictions, and model performance easier to understand.",
+      "skills": []
+    },
+    {
+      "t": "AI-Powered Pet Adoption Platform",
+      "cat": "Computer Vision · Web Application",
+      "year": "2026",
+      "role": "AI & Web Developer",
+      "desc": "Developed a web platform integrating computer vision and image similarity to match lost-cat photographs with found-cat records.",
+      "tech": [
+        "Computer Vision",
+        "Image Similarity",
+        "AI",
+        "Web Development"
+      ],
+      "status": "In progress",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": false,
+      "award": "",
+      "problem": "Matching lost pets with found-pet records manually can be time-consuming and inefficient.",
+      "build": "Developing a web platform incorporating computer vision and image similarity to identify potential matches between lost-cat photographs and found-cat records.",
+      "outcome": "An in-progress prototype exploring AI-assisted pet identification and recovery.",
+      "skills": []
+    },
+    {
+      "t": "Cloud-Based Network Device Manager",
+      "cat": "Android · Cloud · Networking",
+      "year": "2026",
+      "role": "Android Developer",
+      "desc": "Developed a Java-based Android application for network device management and monitoring, using Firebase Realtime Database for real-time data synchronization.",
+      "tech": [
+        "Java",
+        "Android Studio",
+        "Firebase Realtime Database",
+        "Android Development"
+      ],
+      "status": "Prototype",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": false,
+      "award": "",
+      "problem": "Managing network device information requires centralized access and consistent data synchronization.",
+      "build": "Developed a Java-based Android application using Firebase Realtime Database to manage and synchronize network device records.",
+      "outcome": "Created a mobile application prototype supporting centralized network device management and real-time synchronization.",
+      "skills": [
+        "Firebase"
+      ]
+    },
+    {
+      "t": "Iris Flower Classification",
+      "cat": "Machine Learning · Classification",
+      "year": "2026",
+      "role": "Machine Learning Developer",
+      "desc": "Built, trained, and evaluated a machine learning classifier using Python, Pandas, NumPy, and Scikit-learn, covering data preprocessing and model evaluation.",
+      "tech": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Machine Learning"
+      ],
+      "status": "",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": false,
+      "award": "",
+      "problem": "Manual classification of flower species can be replaced by supervised learning using measurable flower characteristics.",
+      "build": "Prepared the dataset, trained a machine learning classifier, and evaluated its classification performance.",
+      "outcome": "Implemented a supervised machine learning classification workflow.",
+      "skills": []
+    },
+    {
+      "t": "Car Rental Database System",
+      "cat": "SQL · Database Design",
+      "year": "",
+      "role": "Database Developer",
+      "desc": "Designed and implemented a relational database for car rental management using SQL, ERD modeling, and database normalization.",
+      "tech": [
+        "SQL",
+        "ERD",
+        "Relational Databases",
+        "Database Normalization"
+      ],
+      "status": "",
+      "gh": "",
+      "demo": "",
+      "shots": [],
+      "featured": false,
+      "award": "",
+      "problem": "Car rental operations require structured management of vehicles, customers, and rental records.",
+      "build": "Designed and implemented a relational database using ERD modeling, SQL, and normalization.",
+      "outcome": "Delivered a structured relational database supporting car rental data management.",
+      "skills": [
+        "Database Design"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "big": "1st Place",
+      "title": "Agentic AI Bootcamp Hackathon",
+      "year": "2026",
+      "project": "Ghosn Al-Qana",
+      "desc": "",
+      "prominent": true
+    }
+  ],
+  "stats": [
+    {
+      "n": "1st",
+      "label": "Place · Agentic AI Hackathon"
+    },
+    {
+      "n": "9",
+      "label": "Technical projects"
+    },
+    {
+      "n": "120+",
+      "label": "IT training hours"
+    },
+    {
+      "n": "7",
+      "label": "Training programs & courses"
+    }
+  ],
+  "experience": [
+    {
+      "kind": "Experience",
+      "title": "IT Summer Training",
+      "org": "Qassim Health Cluster",
+      "year": "2026",
+      "desc": "120+ hours of IT summer training.",
+      "status": "Completed"
+    },
+    {
+      "kind": "Training",
+      "title": "Agentic AI training",
+      "org": "SDA Academy",
+      "year": "2026",
+      "desc": "",
+      "status": ""
+    },
+    {
+      "kind": "Training",
+      "title": "Building and training LLMs from scratch",
+      "org": "Saai Academy",
+      "year": "2026",
+      "desc": "",
+      "status": ""
+    },
+    {
+      "kind": "Training",
+      "title": "Cloud, DevOps & AI training",
+      "org": "Tuwaiq Academy",
+      "year": "2026",
+      "desc": "",
+      "status": ""
+    },
+    {
+      "kind": "Training",
+      "title": "Data Analysis Bootcamp",
+      "org": "Hash Plus",
+      "year": "2025",
+      "desc": "",
+      "status": ""
+    },
+    {
+      "kind": "Training",
+      "title": "AI Applications Bootcamp",
+      "org": "GDSC",
+      "year": "2025",
+      "desc": "",
+      "status": ""
+    }
+  ],
+  "certs": [],
+  "timeline": [
+    {
+      "y": "2022",
+      "t": "The Beginning",
+      "d": "Started my Bachelor's degree in Information Technology at Qassim University."
+    },
+    {
+      "y": "2025",
+      "t": "Exploring AI & Data",
+      "d": "Hash Plus Data Analysis Bootcamp and GDSC AI Applications Bootcamp."
+    },
+    {
+      "y": "2026",
+      "t": "Industry Experience",
+      "d": "Completed 120+ hours of IT summer training at Qassim Health Cluster."
+    },
+    {
+      "y": "2026",
+      "t": "Diving Deeper into AI",
+      "d": "Agentic AI training at SDA Academy, building and training LLMs from scratch at Saai Academy, and Cloud, DevOps & AI training at Tuwaiq Academy."
+    },
+    {
+      "y": "2026",
+      "t": "My First Hackathon Win",
+      "d": "Won first place in the Agentic AI Bootcamp Hackathon with Ghosn Al-Qana."
+    },
+    {
+      "y": "2026–2027",
+      "t": "Building What's Next",
+      "d": "Working on RAWD, my graduation project exploring AI-driven motor insurance."
+    }
+  ],
+  "values": [
+    "الصدق",
+    "الفضول",
+    "الإتقان",
+    "الجرأة",
+    "الهدوء"
+  ],
+  "v": 2
+}
